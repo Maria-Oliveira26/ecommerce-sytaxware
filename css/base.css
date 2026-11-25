@@ -1,6 +1,13 @@
+/* base.css */
 body{
     font-family: var(--fonte-principal);
     color: #333333;
+}
+
+main{
+    padding: 0.25rem 0 0;
+    max-width: 1360px;
+    margin: 0 auto;
 }
 
 .btn{
@@ -11,7 +18,7 @@ body{
     color: #ffffff;
     font-weight: 400;
     padding: 10px 20px;
-    transition: background-color 0.3s, border 0.3s;
+    transition: backgound-color 0.3s, border 0.3s;
 }
 
 .btn-outline{
@@ -22,12 +29,11 @@ body{
 
 .btn-filled{
     background-color: #ffffff;
-    color: #6329a2;
-    border: 2px solid #ffffff;
+    color: #6329A2;
 }
 
 .btn:hover{
-    background-color: #6329a2;
+    background-color: #6329A2;
     color: #ffffff;
-    border-color: #6329a2;
+    border-color: #6329A2;
 }

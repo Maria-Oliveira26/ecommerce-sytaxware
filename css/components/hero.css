@@ -1,8 +1,10 @@
+/* hero.css */
 .hero-section{
     background: url(../../images/banners/hero.jpg) no-repeat center;
     background-size: cover;
     height: 500px;
     position: relative;
+    border-radius: 20px;
 }
 
 .hero-overlay{
@@ -15,9 +17,9 @@
 }
 
 .hero-content{
-     color: #ffffff;
-     max-width: 388px;
-     text-align: center;
+    color: #ffffff;
+    max-width: 360px;
+    text-align: center;
 }
 
 .hero-buttons{
@@ -37,5 +39,4 @@
     font-size: 1.25rem;
     font-weight: 400;
 }
-
 
