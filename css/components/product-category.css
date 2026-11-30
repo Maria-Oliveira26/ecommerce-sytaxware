@@ -1,18 +1,18 @@
 /* product-category.css */
 .categories-section {
-	padding-top: 40px;
-	padding-bottom: 40px;
+	padding-top: 2.5rem;
+	padding-bottom: 2.5rem;
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
-	gap: 30px;
+	gap: 1.875rem;
 }
 
 .category-card {
 	position: relative;
-	width: 317px;
-	height: 500px;
-	border-radius: 15px;
+	width: 19.8125rem;
+	height: 31.25rem;
+	border-radius: 0.9375rem;
 	overflow: hidden;
 }
 
