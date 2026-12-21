@@ -6,9 +6,14 @@ body{
 
 main{
     padding: 2.5rem 0 2.5rem;
-    max-width: 85rem;
+    max-width: 1360px;
     margin: 0 auto;
+}
 
+@media (max-width: 1280px) {
+    main{
+        padding: 0.625rem;
+    }
 }
 
 .btn{
